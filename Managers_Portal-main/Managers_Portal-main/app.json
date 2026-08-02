@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "hospital management",
+    "slug": "hospital-management-ft",
+    "version": "1.0.0",
+    "scheme": "hospital-management",
+    "orientation": "portrait",
+    "icon": "./assets/splashdark.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splashlight.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff",
+      "dark": {
+        "image": "./assets/splashdark.png",
+        "backgroundColor": "#000000"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sidhu.hackathon",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.sidhu.hackathon",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "ACCESS_WIFI_STATE"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/splashdark.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/splashdark.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "fc6d453a-4d71-4ba9-831b-a93bb2df65ee"
+      }
+    },
+    "owner": "sidhu-ft"
+  }
+}
